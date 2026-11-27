@@ -1762,3 +1762,25 @@ body.modal-open {
   .compare { display: none; }
   .compare-mobile { display: block; max-width: 480px; }
 }
+
+/* ---------- Homepage service notice banner ---------- */
+.site-banner {
+  background: #fff4d6;
+  color: var(--color-navy-dark);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+  padding: 0.35rem 1rem;
+}
+
+/* Anchors the absolutely positioned navbar below the banner */
+.home-top {
+  position: relative;
+}
+
+@media (min-width: 901px) {
+  .resources__grid--four {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

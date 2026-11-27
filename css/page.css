@@ -1212,3 +1212,132 @@
     flex-basis: 100%;
   }
 }
+
+/* =========================================================
+   EUROPE PAGE EXTRAS
+========================================================= */
+.section-subtitle--wide { max-width: 760px; }
+
+.section-heading {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--color-navy-dark);
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+.mini-check-grid--spaced { margin-bottom: 3rem; }
+
+.page-europe .visa-section--alt .journey-steps { margin-bottom: 3rem; }
+
+@media (min-width: 901px) {
+  .journey-steps--five { grid-template-columns: repeat(5, 1fr); }
+}
+
+.data-table-wrap {
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-white);
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.data-table th,
+.data-table td {
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(22, 50, 74, 0.12);
+  vertical-align: top;
+  text-align: left;
+}
+
+.data-table thead th {
+  background: var(--color-navy-dark);
+  color: var(--color-white);
+}
+
+.data-table tbody th { color: var(--color-navy-dark); }
+
+.data-table-note {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 3rem;
+}
+
+.cta-banner--spaced { margin-top: 3rem; }
+
+.cta-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+/* Schengen region cards with highlighted maps */
+.region-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 3rem;
+}
+
+.region-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1.75rem;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--color-teal), var(--color-teal-dark));
+  color: var(--color-white);
+}
+
+.region-card__title {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.15rem;
+}
+
+.region-card__count {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+.region-card__map {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  margin: 1rem 0;
+}
+
+.region-card__list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+  list-style: none;
+}
+
+.region-card__list li {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: var(--radius-pill);
+  padding: 0.25rem 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+@media (max-width: 700px) {
+  .region-grid { grid-template-columns: 1fr; }
+}
+
+/* Tighter spacing between the Europe page's stacked sections */
+.page-europe .visa-section { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+.page-europe .data-table-wrap + .data-table-note:last-child { margin-bottom: 0; }
+.page-europe #schengen-visa .notice-box { margin-bottom: 0; }
