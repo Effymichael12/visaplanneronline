@@ -1,6 +1,6 @@
 /* /advisory ad landing page. Builds on style.css. */
 .advisory .hero { min-height: auto; padding-top: 7rem; padding-bottom: 3.5rem; }
-.advisory .hero-form-card { scroll-margin-top: 1.5rem; }
+.advisory .hero-form-card, .adv-pricing { scroll-margin-top: 1.5rem; }
 .adv-eyebrow { color: var(--color-teal); font-weight: 600; font-size: 0.85rem; margin-bottom: 0.75rem; }
 .adv-points { margin-bottom: 1.5rem; display: grid; gap: 0.6rem; }
 .adv-points .check-item { color: var(--color-white); }
@@ -13,6 +13,9 @@
 .adv-founder img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
 .adv-founder__quote { color: var(--color-navy-dark); margin-bottom: 0.5rem; }
 .adv-founder__name { color: var(--color-teal-dark); font-weight: 600; font-size: 0.88rem; }
+.adv-pricing { padding-top: 2rem; }
+.adv-email { display: inline-block; margin-top: 0.25rem; background: var(--color-teal); color: var(--color-navy-dark); font-weight: 700; padding: 0.15rem 0.7rem; border-radius: var(--radius-pill); overflow-wrap: anywhere; }
+.adv-email:hover { background: var(--color-navy-dark); color: var(--color-white); }
 .adv-cta { text-align: center; padding: 3.5rem 1.5rem; background: var(--color-navy); color: var(--color-white); }
 .adv-cta h2 { font-family: var(--font-heading); font-size: clamp(1.6rem, 3.5vw, 2.25rem); }
 .adv-cta p { margin-bottom: 1.5rem; opacity: 0.85; }
@@ -26,7 +29,7 @@
 @media (max-width: 600px) {
   .advisory .hero { padding-top: 5.5rem; }
   .advisory .hero__title { font-size: 1.7rem; }
-  .advisory .hero-form-card { margin-top: 0; padding-top: 1.5rem; }
+  .advisory .hero-form-card, .adv-pricing { margin-top: 0; padding-top: 1.5rem; }
   .adv-link { display: inline-block; margin-bottom: 1.5rem; }
   .adv-founder { flex-direction: column; text-align: center; }
 }
