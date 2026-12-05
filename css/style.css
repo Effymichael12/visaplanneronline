@@ -376,7 +376,7 @@ img {
 .hero-form-card__title {
   font-family: var(--font-heading);
   font-weight: 700;
-  font-size: 1.15rem;
+  font-size: 1.6rem;
   color: var(--color-navy-dark);
   margin-bottom: 0.4rem;
   padding-right: 1rem;
@@ -432,6 +432,7 @@ img {
   width: 100%;
   padding: 0.85rem;
   margin-top: 0.15rem;
+  font-size: 1.1rem;
 }
 
 /* =========================================================

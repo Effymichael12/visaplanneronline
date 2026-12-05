@@ -39,7 +39,7 @@
       <a href="index.html" class="navbar__logo">
         <img src="images/logo-visa-planner.svg" alt="Visa Planner Online" class="navbar__logo-img" />
       </a>
-      <a href="#hero-consultation" class="btn btn--teal navbar__cta">Book Free Call</a>
+      <a href="#hero-consultation" class="btn btn--teal navbar__cta">Get In Touch</a>
     </div>
   </header>
 
@@ -58,11 +58,20 @@
           <li class="check-item">Affordable pricing starting from R999</li>
         </ul>
         <a href="#pricing" class="adv-link">See pricing &darr;</a>
+        <div class="adv-countries">
+          <p class="adv-countries__title">We have helped applicants from</p>
+          <ul class="adv-countries__list">
+            <li>🇿🇦 South Africa</li>
+            <li>🇧🇼 Botswana</li>
+            <li>🇲🇿 Mozambique</li>
+            <li>🇮🇳 India</li>
+          </ul>
+        </div>
       </div>
 
       <div class="hero-form-card" id="hero-consultation">
-        <h2 class="hero-form-card__title">Book Your Free Discovery Call</h2>
-        <p class="hero-form-card__text">Tell us where you're heading. No cost, no obligation.</p>
+        <h2 class="hero-form-card__title">Get In Touch 👋</h2>
+        <p class="hero-form-card__text">Tell us where you're heading.</p>
 
         <form class="hero-form" id="heroConsultForm">
           <input type="hidden" name="formType" value="consultation" />
@@ -109,7 +118,7 @@
             </select>
           </div>
 
-          <button type="submit" class="btn btn--teal hero-form__submit">Book My Free Discovery Call</button>
+          <button type="submit" class="btn btn--teal hero-form__submit">Get In Touch</button>
           <p class="contact-form__status" aria-live="polite"></p>
           <p class="contact-form__consent">
             By submitting, you agree to be contacted by Visa Planner Online. We respect your privacy and never sell your data.
@@ -128,14 +137,17 @@
         <div class="intro-card">
           <img class="intro-card__icon" src="images/understand.png" alt="" />
           <h3 class="intro-card__title">Understand</h3>
+          <p class="intro-card__text">Know what the process involves before you begin.</p>
         </div>
         <div class="intro-card">
           <img class="intro-card__icon" src="images/prepare.png" alt="" />
           <h3 class="intro-card__title">Prepare</h3>
+          <p class="intro-card__text">Organize your application and supporting information.</p>
         </div>
         <div class="intro-card">
           <img class="intro-card__icon" src="images/practice.png" alt="" />
           <h3 class="intro-card__title">Practice</h3>
+          <p class="intro-card__text">Walk into your interview knowing what to expect.</p>
         </div>
       </div>
 
@@ -165,17 +177,20 @@
       <div class="pricing__grid">
         <div class="price-card">
           <h3 class="price-card__name">Basic</h3>
+          <p class="price-card__desc">Visitor visa submission assistance for first-time US, UK and Schengen visa applicants.</p>
           <p class="price-card__price">R999<span>/application</span></p>
           <a href="#hero-consultation" class="btn btn--outline-navy price-card__btn">Select Basic</a>
         </div>
         <div class="price-card">
           <h3 class="price-card__name">Standard</h3>
+          <p class="price-card__desc">For students, anyone re-applying after a denial, or visitors who need in-depth assistance and support.</p>
           <p class="price-card__price">R3,799<span>/application</span></p>
           <a href="#hero-consultation" class="btn btn--outline-navy price-card__btn">Select Standard</a>
         </div>
         <div class="price-card price-card--featured">
           <span class="price-card__badge">Most Popular</span>
           <h3 class="price-card__name">Advanced</h3>
+          <p class="price-card__desc">Complete peace of mind, from strategy and submission to your interview and the border.</p>
           <p class="price-card__price">R4,500<span>/application</span></p>
           <a href="#hero-consultation" class="btn btn--light price-card__btn">Select Advanced</a>
         </div>
@@ -191,10 +206,54 @@
     </div>
   </section>
 
+  <!-- ===== FREE RESOURCES SECTION ===== -->
+  <section class="resources" id="resources">
+    <div class="resources__inner">
+      <h2 class="resources__title">Free Resources For Your Journey.</h2>
+      <p class="resources__text">
+        Practical guides for South Africans applying to the US, UK and Europe — to help you
+        understand the process and prepare for life beyond the application.
+      </p>
+
+      <div class="resources__grid">
+        <article class="resource-card" style="background-image: url('images/resource-f1-visa.jpg');">
+          <div class="resource-card__overlay"></div>
+          <div class="resource-card__content">
+            <span class="resource-card__badge"><span class="resource-card__badge-icon">🎓</span>F-1 Visa</span>
+            <h3 class="resource-card__title">F-1 Visa Interview Preparation Guide</h3>
+            <p class="resource-card__text">Master the common questions and present your case confidently to the officer.</p>
+            <button type="button" class="btn btn--light resource-card__btn" data-resource="f1-visa-guide" data-resource-title="F-1 Visa Interview Preparation Guide">Download for Free</button>
+          </div>
+        </article>
+
+        <article class="resource-card" style="background-image: url('images/resource-usa.jpg');">
+          <div class="resource-card__overlay"></div>
+          <div class="resource-card__content">
+            <span class="resource-card__badge"><span class="resource-card__badge-icon">🗽</span>USA</span>
+            <h3 class="resource-card__title">Moving to America: Your First 30 Days</h3>
+            <p class="resource-card__text">A comprehensive checklist for setting up banking, housing, and essentials.</p>
+            <button type="button" class="btn btn--light resource-card__btn" data-resource="usa-arrival-checklist" data-resource-title="Moving to America: Your First 30 Days">Download for Free</button>
+          </div>
+        </article>
+
+        <article class="resource-card" style="background-image: url('images/resource-uk.jpg');">
+          <div class="resource-card__overlay"></div>
+          <div class="resource-card__content">
+            <span class="resource-card__badge"><span class="resource-card__badge-icon">🎡</span>UK</span>
+            <h3 class="resource-card__title">UK Student Arrival Checklist</h3>
+            <p class="resource-card__text">Navigate BRP collection, registering with a GP, and opening a UK bank account.</p>
+            <button type="button" class="btn btn--light resource-card__btn" data-resource="uk-arrival-checklist" data-resource-title="UK Student Arrival Checklist">Download for Free</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
   <section class="adv-cta">
     <h2>Ready to Walk In Prepared?</h2>
-    <p>Start with a free discovery call.</p>
-    <a href="#hero-consultation" class="btn btn--light">Book My Free Discovery Call</a>
+    <p>We're happy to answer your questions.</p>
+    <a href="#hero-consultation" class="btn btn--light">Get In Touch</a>
   </section>
 
   <footer class="footer adv-footer">
@@ -209,7 +268,42 @@
   </footer>
 
 
+  <!-- ===== FREE RESOURCE DOWNLOAD MODAL ===== -->
+  <div class="modal" id="resourceModal" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="resourceModalTitle">
+      <button type="button" class="modal__close" data-modal-close aria-label="Close">&times;</button>
+
+      <h3 class="modal__title" id="resourceModalTitle">Get Your Free Guide</h3>
+      <p class="modal__text">
+        Enter your email and we'll send <span id="resourceModalResourceName">this guide</span>
+        straight to your inbox as a PDF.
+      </p>
+
+      <form class="modal__form" id="resourceForm">
+        <input type="hidden" name="formType" value="download" />
+        <input type="hidden" name="resourceSlug" id="resourceSlug" />
+        <input type="hidden" name="resourceTitle" id="resourceTitle" />
+
+        <div class="contact-form__field">
+          <label for="resourceEmail">Email Address</label>
+          <input type="email" id="resourceEmail" name="email" placeholder="alex@example.com" required />
+        </div>
+
+        <button type="submit" class="btn btn--dark modal__submit">Send Me the PDF</button>
+
+        <p class="contact-form__status" aria-live="polite"></p>
+
+        <p class="contact-form__consent">
+          By submitting, you agree to be contacted by Visa Planner Online. We respect your
+          privacy and never sell your data.
+        </p>
+      </form>
+    </div>
+  </div>
+
   <script src="js/config.js"></script>
   <script src="js/hero-consultation-form.js"></script>
+  <script src="js/resource-download.js"></script>
 </body>
 </html>

@@ -50,7 +50,7 @@
       body: formData,
     })
       .then(function () {
-        setStatus("Thanks! We've received your details and will be in touch to book your call.", "success");
+        setStatus("Thanks! We've received your details and will be in touch soon.", "success");
         form.reset();
       })
       .catch(function () {
